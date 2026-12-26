@@ -1,0 +1,40 @@
+cask "chroma-widener" do
+  version "3.1.0"
+  sha256 "87dfb4dc1d2b620583dacd99224fd6619a6b5071ff956ca748521e65309e0ad0"
+
+  url "https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip",
+      verified:   "chroma-cdn.chromaaudio.workers.dev/",
+      user_agent: :fake
+  name "ChromaWidener"
+  desc "Free forever comb-free stereo widener and sub-bass anchor (Universal AUv2 + VST3)"
+  homepage "https://haidood.github.io/chroma-release/free-vst-plugins/"
+
+  depends_on macos: ">= :big_sur"
+
+  artifact "ChromaWidener.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaWidener.component"
+  artifact "ChromaWidener.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/ChromaWidener.vst3"
+
+  caveats <<~'EOS'
+    ChromaWidener is an unsigned (ad-hoc signed) indie C++ universal binary
+    (Apple Silicon M1-M4 arm64 + Intel x86_64), verified by published SHA-256
+    checksums at:
+      https://chroma-cdn.chromaaudio.workers.dev/checksums.json
+
+    To bypass macOS Gatekeeper quarantine on install, pass --no-quarantine:
+      brew install --cask --no-quarantine chroma-widener
+
+    If already installed without --no-quarantine, clear quarantine manually:
+      sudo xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/Components/ChromaWidener.component
+      sudo xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/VST3/ChromaWidener.vst3
+
+    Then reopen your DAW and rescan Audio Units / VST3 plugins.
+    In Logic Pro, run `killall -9 AudioComponentRegistrar` if the AU does not appear right away.
+
+    More from Chroma Audio (one-time licenses, zero subscriptions, zero iLok):
+      Indie Mix Pack ($5): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
+      Complete Suite ($15): https://chroma-cdn.chromaaudio.workers.dev/buy
+      Studio Discord: https://discord.gg/PkSZBJ6uTU
+  EOS
+end
