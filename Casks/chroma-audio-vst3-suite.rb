@@ -1,19 +1,27 @@
 cask "chroma-audio-vst3-suite" do
   version "2026.12.29"
-  sha256 "c92b26f46a8d91a85a905d7ae0e70e5c14d191e23c6ad5605133881807b4d7c5"
+  sha256 "a42d8904beea2746361f57c1ce60cf8a5714dec330d626c21bc486dbc6fc55a7"
 
-  url "https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_VST3_Suite.dmg",
-      verified:   "chroma-cdn.chromaaudio.workers.dev/",
-      user_agent: :fake
+  url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaAudio_macOS_Universal_VST3_Suite.dmg",
+      verified: "github.com/haidood/chroma-release/"
   name "Chroma Audio Universal VST3 Suite"
-  desc "11 Universal macOS VST3 instruments and effects (Apple Silicon + Intel)"
+  desc "16 Universal macOS VST3 instruments and effects (Apple Silicon + Intel)"
   homepage "https://haidood.github.io/chroma-release/"
 
-  conflicts_with cask: "chroma-widener"
+  conflicts_with cask: [
+    "chroma-27",
+    "chroma-mirror",
+    "chroma-shave",
+    "chroma-widener",
+  ]
   depends_on macos: ">= :big_sur"
 
+  artifact "Chroma27.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/Chroma27.vst3"
   artifact "ChromaComp.vst3",
            target: "/Library/Audio/Plug-Ins/VST3/ChromaComp.vst3"
+  artifact "ChromaDarkHeart.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/ChromaDarkHeart.vst3"
   artifact "ChromaDeep.vst3",
            target: "/Library/Audio/Plug-Ins/VST3/ChromaDeep.vst3"
   artifact "ChromaDelay.vst3",
@@ -22,8 +30,14 @@ cask "chroma-audio-vst3-suite" do
            target: "/Library/Audio/Plug-Ins/VST3/ChromaDrive.vst3"
   artifact "ChromaEQ.vst3",
            target: "/Library/Audio/Plug-Ins/VST3/ChromaEQ.vst3"
+  artifact "ChromaFhaser.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/ChromaFhaser.vst3"
   artifact "ChromaMaster.vst3",
            target: "/Library/Audio/Plug-Ins/VST3/ChromaMaster.vst3"
+  artifact "ChromaMirror.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/ChromaMirror.vst3"
+  artifact "ChromaPolygonal.vst3",
+           target: "/Library/Audio/Plug-Ins/VST3/ChromaPolygonal.vst3"
   artifact "ChromaPulse.vst3",
            target: "/Library/Audio/Plug-Ins/VST3/ChromaPulse.vst3"
   artifact "ChromaShave.vst3",
@@ -37,9 +51,9 @@ cask "chroma-audio-vst3-suite" do
 
   caveats <<~'EOS'
     Chroma Audio VST3 Suite binaries are unsigned (ad-hoc signed) indie C++ universal
-    builds (Apple Silicon M1-M4 arm64 + Intel x86_64), verified by published SHA-256
-    checksums at:
-      https://chroma-cdn.chromaaudio.workers.dev/checksums.json
+    builds (Apple Silicon M1-M4 arm64 + Intel x86_64), pinned to exact SHA-256
+    checksums from GitHub Release v2026.12.26:
+      https://github.com/haidood/chroma-release/releases/tag/v2026.12.26
 
     To bypass macOS Gatekeeper quarantine on install, pass --no-quarantine:
       brew install --cask --no-quarantine chroma-audio-vst3-suite
@@ -51,7 +65,8 @@ cask "chroma-audio-vst3-suite" do
     and run a VST3 plugin rescan. Permanent 128-bit Steinberg FUIDs match Windows 1:1
     for cross-platform macOS and Windows project recall.
 
-    ChromaWidener is free forever; paid suite plugins include unrestricted 14-day trials:
+    ChromaWidener, Chroma27, ChromaMirror, and ChromaShave are free forever; paid
+    suite plugins include unrestricted 14-day trials:
       Indie Mix Pack ($5): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
       Complete Suite ($15): https://chroma-cdn.chromaaudio.workers.dev/buy
       Studio Discord: https://discord.gg/PkSZBJ6uTU

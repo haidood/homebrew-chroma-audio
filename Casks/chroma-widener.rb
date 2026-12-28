@@ -1,14 +1,17 @@
 cask "chroma-widener" do
   version "3.1.0"
-  sha256 "87dfb4dc1d2b620583dacd99224fd6619a6b5071ff956ca748521e65309e0ad0"
+  sha256 "81e87ad323dc7ae6d2e1445fbf7baf29ec275d3727376e0d727140631789b6d4"
 
-  url "https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaWidener_macOS_Free_Universal.zip",
-      verified:   "chroma-cdn.chromaaudio.workers.dev/",
-      user_agent: :fake
+  url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaWidener_macOS_Free_Universal.zip",
+      verified: "github.com/haidood/chroma-release/"
   name "ChromaWidener"
   desc "Free forever comb-free stereo widener and sub-bass anchor (Universal AUv2 + VST3)"
   homepage "https://haidood.github.io/chroma-release/free-vst-plugins/"
 
+  conflicts_with cask: [
+    "chroma-audio-au-suite",
+    "chroma-audio-vst3-suite",
+  ]
   depends_on macos: ">= :big_sur"
 
   artifact "ChromaWidener.component",
@@ -18,9 +21,9 @@ cask "chroma-widener" do
 
   caveats <<~'EOS'
     ChromaWidener is an unsigned (ad-hoc signed) indie C++ universal binary
-    (Apple Silicon M1-M4 arm64 + Intel x86_64), verified by published SHA-256
-    checksums at:
-      https://chroma-cdn.chromaaudio.workers.dev/checksums.json
+    (Apple Silicon M1-M4 arm64 + Intel x86_64), pinned to exact SHA-256
+    checksums from GitHub Release v2026.12.26:
+      https://github.com/haidood/chroma-release/releases/tag/v2026.12.26
 
     To bypass macOS Gatekeeper quarantine on install, pass --no-quarantine:
       brew install --cask --no-quarantine chroma-widener

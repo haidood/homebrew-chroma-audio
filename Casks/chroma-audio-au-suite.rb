@@ -1,19 +1,27 @@
 cask "chroma-audio-au-suite" do
   version "2026.12.29"
-  sha256 "580462ac3868a5abd9d5a4dc89591bbc6ef8866256366f4f0eee00d94f61013c"
+  sha256 "0ba3ad5f1fc84a4f3c84b370985a329f0fa6ea9cfbed4ec31dd1ffcf91e6043b"
 
-  url "https://chroma-cdn.chromaaudio.workers.dev/macos/ChromaAudio_macOS_Universal_AU_Suite.dmg",
-      verified:   "chroma-cdn.chromaaudio.workers.dev/",
-      user_agent: :fake
+  url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaAudio_macOS_Universal_AU_Suite.dmg",
+      verified: "github.com/haidood/chroma-release/"
   name "Chroma Audio Universal AU Suite"
-  desc "12 Universal macOS Audio Unit v2 instruments and effects (Apple Silicon + Intel)"
+  desc "17 Universal macOS Audio Unit v2 instruments and effects (Apple Silicon + Intel)"
   homepage "https://haidood.github.io/chroma-release/"
 
-  conflicts_with cask: "chroma-widener"
+  conflicts_with cask: [
+    "chroma-27",
+    "chroma-mirror",
+    "chroma-shave",
+    "chroma-widener",
+  ]
   depends_on macos: ">= :big_sur"
 
+  artifact "Chroma27.component",
+           target: "/Library/Audio/Plug-Ins/Components/Chroma27.component"
   artifact "ChromaComp.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaComp.component"
+  artifact "ChromaDarkHeart.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaDarkHeart.component"
   artifact "ChromaDeep.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaDeep.component"
   artifact "ChromaDelay.component",
@@ -22,8 +30,14 @@ cask "chroma-audio-au-suite" do
            target: "/Library/Audio/Plug-Ins/Components/ChromaDrive.component"
   artifact "ChromaEQ.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaEQ.component"
+  artifact "ChromaFhaser.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaFhaser.component"
   artifact "ChromaMaster.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaMaster.component"
+  artifact "ChromaMirror.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaMirror.component"
+  artifact "ChromaPolygonal.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaPolygonal.component"
   artifact "ChromaPulse.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaPulse.component"
   artifact "ChromaShave.component",
@@ -39,9 +53,9 @@ cask "chroma-audio-au-suite" do
 
   caveats <<~'EOS'
     Chroma Audio AU Suite binaries are unsigned (ad-hoc signed) indie C++ universal
-    builds (Apple Silicon M1-M4 arm64 + Intel x86_64), verified by published SHA-256
-    checksums at:
-      https://chroma-cdn.chromaaudio.workers.dev/checksums.json
+    builds (Apple Silicon M1-M4 arm64 + Intel x86_64), pinned to exact SHA-256
+    checksums from GitHub Release v2026.12.26:
+      https://github.com/haidood/chroma-release/releases/tag/v2026.12.26
 
     To bypass macOS Gatekeeper quarantine on install, pass --no-quarantine:
       brew install --cask --no-quarantine chroma-audio-au-suite
@@ -53,7 +67,8 @@ cask "chroma-audio-au-suite" do
     If new units do not appear immediately, run:
       killall -9 AudioComponentRegistrar
 
-    ChromaWidener is free forever; paid suite plugins include unrestricted 14-day trials:
+    ChromaWidener, Chroma27, ChromaMirror, and ChromaShave are free forever; paid
+    suite plugins include unrestricted 14-day trials:
       Indie Mix Pack ($5): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
       Complete Suite ($15): https://chroma-cdn.chromaaudio.workers.dev/buy
       Studio Discord: https://discord.gg/PkSZBJ6uTU
