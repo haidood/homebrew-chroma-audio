@@ -1,17 +1,18 @@
 cask "chroma-audio-vst3-suite" do
-  version "2026.12.29"
-  sha256 "a42d8904beea2746361f57c1ce60cf8a5714dec330d626c21bc486dbc6fc55a7"
+  version "2026.12.30"
+  sha256 "a54f75b9499e62e936b0939ca02b0805d80ec3de28f3d98fdabe82f77788b678"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaAudio_macOS_Universal_VST3_Suite.dmg",
       verified: "github.com/haidood/chroma-release/"
   name "Chroma Audio Universal VST3 Suite"
-  desc "16 Universal macOS VST3 instruments and effects (Apple Silicon + Intel)"
+  desc "19 Universal macOS VST3 instruments and effects (Apple Silicon + Intel)"
   homepage "https://haidood.github.io/chroma-release/"
 
   conflicts_with cask: [
     "chroma-27",
     "chroma-mirror",
     "chroma-shave",
+    "chroma-transient-shaper",
     "chroma-widener",
   ]
   depends_on macos: ">= :big_sur"

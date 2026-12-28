@@ -1,17 +1,18 @@
 cask "chroma-audio-au-suite" do
-  version "2026.12.29"
-  sha256 "0ba3ad5f1fc84a4f3c84b370985a329f0fa6ea9cfbed4ec31dd1ffcf91e6043b"
+  version "2026.12.30"
+  sha256 "b973b607554dded8a496d931569962a252dbf997e5021b42e8c28d3b10e6b78b"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaAudio_macOS_Universal_AU_Suite.dmg",
       verified: "github.com/haidood/chroma-release/"
   name "Chroma Audio Universal AU Suite"
-  desc "17 Universal macOS Audio Unit v2 instruments and effects (Apple Silicon + Intel)"
+  desc "20 Universal macOS Audio Unit v2 instruments and effects (Apple Silicon + Intel)"
   homepage "https://haidood.github.io/chroma-release/"
 
   conflicts_with cask: [
     "chroma-27",
     "chroma-mirror",
     "chroma-shave",
+    "chroma-transient-shaper",
     "chroma-widener",
   ]
   depends_on macos: ">= :big_sur"

@@ -1,6 +1,6 @@
 cask "chroma-27" do
   version "1.0.0"
-  sha256 "f747e1426f32f706f60abc0ef832f967b2b8af97084e680342a07b438227602b"
+  sha256 "19f73fec87cf39e8756eacab33349ce30f3ece635bbd3a9ce52af79a7e058e8d"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/Chroma27_macOS_Free_Universal.zip",
       verified: "github.com/haidood/chroma-release/"
