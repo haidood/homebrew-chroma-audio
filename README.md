@@ -26,13 +26,13 @@ brew install --cask --no-quarantine chroma-mirror
 brew install --cask --no-quarantine chroma-27
 ```
 
-Install the full **Universal Audio Unit v2 Suite** (20 `.component` bundles for Logic Pro, GarageBand, Ableton Live, Studio One, and REAPER):
+Install the full **Universal Audio Unit v2 Suite** (24 `.component` bundles for Logic Pro, GarageBand, Ableton Live, Studio One, and REAPER):
 
 ```bash
 brew install --cask --no-quarantine chroma-audio-au-suite
 ```
 
-Install the full **Universal VST3 Suite** (19 `.vst3` bundles for Ableton Live, FL Studio, Cubase, REAPER, Studio One, and Bitwig):
+Install the full **Universal VST3 Suite** (23 `.vst3` bundles for Ableton Live, FL Studio, Cubase, REAPER, Studio One, and Bitwig):
 
 ```bash
 brew install --cask --no-quarantine chroma-audio-vst3-suite
@@ -44,8 +44,8 @@ You can install `chroma-audio-au-suite` and `chroma-audio-vst3-suite` side by si
 
 | Cask | Version | Format & Install Path | Included Plugins |
 | - | - | - | - |
-| `chroma-audio-au-suite` | `2026.12.29` | AUv2 (`/Library/Audio/Plug-Ins/Components/`) | 20 AUv2 components: `Chroma27`, `ChromaComp`, `ChromaDarkHeart`, `ChromaDeep`, `ChromaDelay`, `ChromaDrive`, `ChromaEQ`, `ChromaFhaser`, `ChromaMaster`, `ChromaMirror`, `ChromaPolygonal`, `ChromaPulse`, `ChromaShave`, `ChromaSlice`, `ChromaTransientShaper`, `ChromaVerb`, `ChromaVoice`, `ChromaVoiceFX`, `ChromaWidener`, `ChromaX` |
-| `chroma-audio-vst3-suite` | `2026.12.29` | VST3 (`/Library/Audio/Plug-Ins/VST3/`) | 19 VST3 bundles: `Chroma27`, `ChromaComp`, `ChromaDarkHeart`, `ChromaDeep`, `ChromaDelay`, `ChromaDrive`, `ChromaEQ`, `ChromaFhaser`, `ChromaMaster`, `ChromaMirror`, `ChromaPolygonal`, `ChromaPulse`, `ChromaShave`, `ChromaSlice`, `ChromaTransientShaper`, `ChromaVerb`, `ChromaVoice`, `ChromaWidener`, `ChromaX` |
+| `chroma-audio-au-suite` | `2026.12.31` | AUv2 (`/Library/Audio/Plug-Ins/Components/`) | 24 AUv2 components: `Chroma27`, `ChromaComp`, `ChromaCrush`, `ChromaDarkHeart`, `ChromaDeep`, `ChromaDelay`, `ChromaDesigner`, `ChromaDrive`, `ChromaEQ`, `ChromaFhaser`, `ChromaLattice`, `ChromaMaster`, `ChromaMirror`, `ChromaPolygonal`, `ChromaPulse`, `ChromaScramble`, `ChromaShave`, `ChromaSlice`, `ChromaTransientShaper`, `ChromaVerb`, `ChromaVoice`, `ChromaVoiceFX`, `ChromaWidener`, `ChromaX` |
+| `chroma-audio-vst3-suite` | `2026.12.31` | VST3 (`/Library/Audio/Plug-Ins/VST3/`) | 23 VST3 bundles: `Chroma27`, `ChromaComp`, `ChromaCrush`, `ChromaDarkHeart`, `ChromaDeep`, `ChromaDelay`, `ChromaDesigner`, `ChromaDrive`, `ChromaEQ`, `ChromaFhaser`, `ChromaLattice`, `ChromaMaster`, `ChromaMirror`, `ChromaPolygonal`, `ChromaPulse`, `ChromaScramble`, `ChromaShave`, `ChromaSlice`, `ChromaTransientShaper`, `ChromaVerb`, `ChromaVoice`, `ChromaWidener`, `ChromaX` |
 | `chroma-widener` | `3.1.0` | AUv2 + VST3 | `ChromaWidener` (Free Forever: comb-free stereo widener, binaural room depth, side air, 48 dB/oct mono sub anchor, 32 presets) |
 | `chroma-transient-shaper` | `3.0.0` | AUv2 + VST3 | `ChromaTransientShaper` (Free Forever: zero-latency attack and sustain transient sculptor for drums and mix bus) |
 | `chroma-shave` | `0.2.0` | AUv2 + VST3 | `ChromaShave` (Free Forever: clip-residue tuned air and adaptive sub shaper, 24 presets) |
@@ -77,7 +77,7 @@ All Chroma Audio licenses are perpetual offline `CHRM-V2` keys valid on up to 3 
 
 - **5 Free Forever Plugins (`$0`)**: `ChromaWidener`, `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, and `Chroma27` (all 5 on both Universal macOS AUv2 + VST3 and Windows 64-bit VST3/VST2), plus Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
 - **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 Windows 64-bit VST3/VST2 and 20 Universal macOS AUv2 / 19 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 Windows 64-bit VST3/VST2 and 24 Universal macOS AUv2 / 23 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
 
 ## Links
 

@@ -1,6 +1,6 @@
 cask "chroma-widener" do
   version "3.1.0"
-  sha256 "59a385951e6cb3ae07174d0a6b94267223583f5b348954902ddebeb40764461e"
+  sha256 "4577ceb5dcbd2619a85d98a82e976d3178021dc15723ba77e62dec0e3530f308"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaWidener_macOS_Free_Universal.zip",
       verified: "github.com/haidood/chroma-release/"

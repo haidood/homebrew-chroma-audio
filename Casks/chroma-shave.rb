@@ -1,6 +1,6 @@
 cask "chroma-shave" do
   version "0.2.0"
-  sha256 "08f544273ab6960803b01e5b3d84174d2a4f45d9a2970fd296236231ba5e4709"
+  sha256 "34bdb74d94ce5cd4d92a89f24bebfbbcea75baf4d98afa32cf96f395a2a0987a"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaShave_macOS_Free_Universal.zip",
       verified: "github.com/haidood/chroma-release/"

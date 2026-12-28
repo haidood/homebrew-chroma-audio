@@ -1,6 +1,6 @@
 cask "chroma-mirror" do
   version "1.1.0"
-  sha256 "39568f8080c9c09cfe5e1dc9df6a10d7b6aba908ec4a80970da631aab1a5a85e"
+  sha256 "79c4108e082c50efe76d3c0a4a192c4fa261a56f6fe3093524853d2ae45fc7dd"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaMirror_macOS_Free_Universal.zip",
       verified: "github.com/haidood/chroma-release/"
