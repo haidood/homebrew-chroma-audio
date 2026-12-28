@@ -1,11 +1,11 @@
 cask "chroma-audio-au-suite" do
-  version "2026.12.31"
-  sha256 "e02fff8fb0b83fb4c5a363d14777f28b45da6061a5b44e9d7d58fa46e9a8abc8"
+  version "2026.12.32"
+  sha256 "111b0f0528b55f35c13fdd1dbb40ba172c5201dfed5de78df05369008996ca5a"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaAudio_macOS_Universal_AU_Suite.dmg",
       verified: "github.com/haidood/chroma-release/"
   name "Chroma Audio Universal AU Suite"
-  desc "24 Universal macOS Audio Unit v2 instruments and effects (Apple Silicon + Intel)"
+  desc "All 26 Universal macOS Audio Unit v2 instruments and effects (100% Win+Mac parity)"
   homepage "https://haidood.github.io/chroma-release/"
 
   conflicts_with cask: [
@@ -21,6 +21,8 @@ cask "chroma-audio-au-suite" do
            target: "/Library/Audio/Plug-Ins/Components/Chroma27.component"
   artifact "ChromaComp.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaComp.component"
+  artifact "ChromaCore.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaCore.component"
   artifact "ChromaCrush.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaCrush.component"
   artifact "ChromaDarkHeart.component",
@@ -57,6 +59,8 @@ cask "chroma-audio-au-suite" do
            target: "/Library/Audio/Plug-Ins/Components/ChromaTransientShaper.component"
   artifact "ChromaVerb.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaVerb.component"
+  artifact "ChromaVeyra.component",
+           target: "/Library/Audio/Plug-Ins/Components/ChromaVeyra.component"
   artifact "ChromaVoice.component",
            target: "/Library/Audio/Plug-Ins/Components/ChromaVoice.component"
   artifact "ChromaVoiceFX.component",
@@ -75,14 +79,12 @@ cask "chroma-audio-au-suite" do
     To bypass macOS Gatekeeper quarantine on install, pass --no-quarantine:
       brew install --cask --no-quarantine chroma-audio-au-suite
 
-    If already installed without --no-quarantine, clear quarantine manually:
-      sudo xattr -dr com.apple.quarantine /Library/Audio/Plug-Ins/Components/Chroma*.component
-
     Refresh the Logic Pro / GarageBand Audio Unit cache after installing:
       killall -9 AudioComponentRegistrar
 
-    Licensing (zero subscription, zero iLok, 14-day zero-signup trial on paid plugins):
-      Indie Mix Pack ($5): https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-      Complete Suite ($15): https://chroma-cdn.chromaaudio.workers.dev/buy
+    Licensing (5 plugins free forever; 14-day trial on paid plugins, zero iLok):
+      New Year Studio Pass ($0): https://chroma-cdn.chromaaudio.workers.dev/pass
+      Indie Mix Pack ($5):       https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
+      Complete Suite ($15):      https://chroma-cdn.chromaaudio.workers.dev/buy
   EOS
 end

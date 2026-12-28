@@ -1,6 +1,6 @@
 cask "chroma-transient-shaper" do
   version "3.0.0"
-  sha256 "561d1789c69a3577fa39aa1c293bfbb4fdd54e3674ec845c1c95f4585a745d4f"
+  sha256 "026b8fa0e6aed842a06225ece36af2631d48d8428cd170a37790083251545f22"
 
   url "https://github.com/haidood/chroma-release/releases/download/v2026.12.26/ChromaTransientShaper_macOS_Free_Universal.zip",
       verified: "github.com/haidood/chroma-release/"
