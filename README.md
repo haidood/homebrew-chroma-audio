@@ -7,7 +7,7 @@ Official [Homebrew](https://brew.sh) Cask tap for **Chroma Audio**: Universal ma
 One-line SHA-256 verified installer for all 5 Free Forever macOS Universal plugins (AUv2 + VST3, zero Homebrew required):
 
 ```bash
-curl -fsSL https://chroma-cdn.chromaaudio.workers.dev/install.sh | bash
+curl -fsSL https://chromaaudiosuite.com/install.sh | bash
 ```
 
 Or install via Homebrew Cask. Tap the repository once:
@@ -76,12 +76,12 @@ killall -9 AudioComponentRegistrar
 All Chroma Audio licenses are perpetual offline `CHRM-V2` keys valid on up to 3 macOS or Windows workstations, with zero subscriptions, zero iLok, unrestricted 14-day zero-signup trials, and a 14-day money-back guarantee:
 
 - **5 Free Forever Plugins (`$0`)**: `ChromaWidener`, `ChromaTransientShaper`, `ChromaShave`, `ChromaMirror`, and `Chroma27` (all 5 on both Universal macOS AUv2 + VST3 and Windows 64-bit VST3/VST2), plus Chroma Pocket: https://haidood.github.io/chroma-release/free-vst-plugins/
-- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chroma-cdn.chromaaudio.workers.dev/buy?sku=CHRM-SUPPORTER-5
-- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 Windows 64-bit VST3/VST2 and 26 Universal macOS AUv2 / 25 VST3 builds: https://chroma-cdn.chromaaudio.workers.dev/buy
+- **Indie Mix Pack (`$5` one-time)**: `ChromaComp` + `ChromaDelay` + `ChromaVerb` + 15.97 MB Holiday WAV/MIDI Pack: https://chromaaudiosuite.com/buy?sku=CHRM-SUPPORTER-5
+- **Complete Win64 + macOS Suite (`$15` one-time)**: All 25 Windows 64-bit VST3/VST2 and 26 Universal macOS AUv2 / 25 VST3 builds: https://chromaaudiosuite.com/buy
 
 ## Links
 
-- **Official Catalog & Live Studio Stage**: https://chroma-cdn.chromaaudio.workers.dev/show
+- **Official Catalog & Live Studio Stage**: https://chromaaudiosuite.com/show
 - **Storefront & Audio Demos**: https://haidood.github.io/chroma-release/
 - **Windows Scoop Bucket**: https://github.com/haidood/scoop-chroma-audio
 - **GitHub Releases**: https://github.com/haidood/chroma-release/releases
